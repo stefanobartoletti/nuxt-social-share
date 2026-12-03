@@ -10,7 +10,7 @@
         </UPageAside>
       </template>
 
-      <slot></slot>
+      <slot />
     </UPage>
   </UContainer>
 </template>
