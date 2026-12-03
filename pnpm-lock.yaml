@@ -283,7 +283,7 @@ importers:
         specifier: ^4.7.0
         version: 4.7.1(0d80fb226c27a21c39a94e189956d53a)
       posthog-js:
-        specifier: ^1.456.1
+        specifier: ^1.456.2
         version: 1.456.7
     devDependencies:
       '@nuxt/devtools':

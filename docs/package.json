@@ -23,7 +23,7 @@
     "@takumi-rs/core": "2.22.1",
     "better-sqlite3": "^13.2.0",
     "nuxt": "^4.7.0",
-    "posthog-js": "^1.456.1"
+    "posthog-js": "^1.456.2"
   },
   "devDependencies": {
     "@nuxt/devtools": "4.2.2",
