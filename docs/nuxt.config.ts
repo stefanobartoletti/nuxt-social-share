@@ -77,7 +77,7 @@ export default defineNuxtConfig({
             clientId: process.env.DATABUDDY_CLIENT_ID,
             proxy: false,
             trigger: 'onNuxtReady',
-            trackWebVitals: true,
+            trackWebVitals: false,
             trackInteractions: true,
             trackOutgoingLinks: true,
           }
