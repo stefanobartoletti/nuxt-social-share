@@ -31,6 +31,6 @@
     "@stefanobartoletti/eslint-config": "^6.3.3",
     "eslint": "^10.17.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "~6.0.3"
+    "typescript": "~7.1.2"
   }
 }
